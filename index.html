@@ -43,8 +43,8 @@
     background: var(--blue) radial-gradient(110% 85% at 50% 45%, var(--blue) 0%, var(--blue-deep) 55%, var(--blue-night) 100%);
   }
   header .wrap { display: flex; align-items: center; justify-content: space-between; padding-top: 1.25rem; padding-bottom: 1.25rem; }
-  .brand { display: flex; align-items: center; gap: .7rem; text-decoration: none; font-weight: 700; font-size: 1.4rem; letter-spacing: -.01em; }
-  .brand img { width: 2.5rem; height: 2.5rem; display: block; }
+  .brand { display: block; }
+  .brand img { height: clamp(3.4rem, 6vw, 4.5rem); width: auto; display: block; }
 
   .btn {
     display: inline-block; text-decoration: none; font-weight: 700; line-height: 1.2;
@@ -87,8 +87,7 @@
   <header>
     <div class="wrap">
       <a class="brand" href="https://rastle.tech/" aria-label="Rastle home">
-        <img src="/assets/logo.svg" alt="" width="40" height="40">
-        <span>Rastle</span>
+        <img src="/assets/wordmark.svg" alt="" width="527" height="133">
       </a>
       <a class="btn btn-ghost" href="https://app.rastle.tech">Sign in</a>
     </div>
